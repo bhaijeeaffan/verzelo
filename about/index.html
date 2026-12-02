@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Our Story — Verzelo</title>
+
+  
+
+  <!-- noUiSlider CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.css"
+    integrity="sha512-y8gN3ed4Iu+PzJbYqitFsflazLXGIJ+3Zqp4rRf5cRFsZ8G+xDaTX8DtJgUezoMKsGrlTTUWhqBxPprjgNmEdw=="
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="/verzelo/static/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="/verzelo/static/css/layout.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/verzelo/>
+  <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/verzelo/>
+  <!-- Filter sidebar styles -->
+  <link rel="stylesheet" href="/verzelo/static/css/filter.css">
+
+  
+  <meta name="description" content="Discover the Verzelo story — small-batch silk scarves, brushed cashmere wraps, and quiet everyday tailoring crafted for longevity.">
+  <link rel="stylesheet" href="/verzelo/static/css/about.css" />
+
+</head>
+<body>
+<aside style="position:relative;z-index:10000;padding:10px 16px;background:#1f2937;color:white;text-align:center;font:14px/1.5 sans-serif">
+  Static preview: browsing is available, but search, accounts, cart, checkout, and forms need the live app.
+</aside>
+
+  <div class="top-bar" id="promoBar">
+    Sign up and get 20% off your first order.
+    <a href="/verzelo/signup">Sign Up Now</a>
+    <button class="close-btn" onclick="document.getElementById('promoBar').style.display='none'">&times;</button>
+  </div>
+
+  <header class="main-nav">
+    <div class="nav-container">
+      <a href="/verzelo/" class="logo">VERZELO</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fa fa-bars"></i>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="/verzelo/products/">Shop</a></li>
+        <li><a href="/verzelo/about">About</a></li>
+        <li><a href="/verzelo/policy/">Policy</a></li>
+        <li><a href="/verzelo/contact/">Contact</a></li>
+        <li class="mobile-only-search">
+          <form class="mobile-nav-search" action="/verzelo/products/" method="get">
+            <input type="search" name="q" placeholder="Search collection…" required>
+            <button type="submit" aria-label="Search"><i class="fa fa-search"></i></button>
+          </form>
+        </li>
+      </ul>
+      <form class="nav-search" action="/verzelo/products/" method="get">
+        <input type="search" name="q" placeholder="Search for products…" required>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+      
+
+
+
+      <div class="nav-icons">
+        <a href="/verzelo/login" title="My Orders">
+          <i class="fas fa-box-open"></i>
+        </a>
+      
+        <a href="/verzelo/cart/" class="cart-icon">
+          <i class="fa fa-shopping-cart"></i>
+          
+        </a>
+
+       <div class="dropdown">
+          <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+            <i class="fa fa-user-circle"></i>
+          </a>
+        <div id="userDropdown" class="dropdown-menu">
+          
+            <a href="/verzelo/login" class="dropdown-item">Login</a>
+            <a href="/verzelo/signup" class="dropdown-item">Sign Up</a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="site-main">
+    
+      
+    
+
+    
+
+
+    
+<!-- 1. FULL-BLEED EDITORIAL STORY HERO -->
+<section class="about-hero">
+  <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1920&q=85" alt="Inside the Verzelo editorial atelier" fetchpriority="high">
+  <div class="about-hero-scrim"></div>
+  <div class="about-hero-inner">
+    <span class="ed-kicker light">The Verzelo House</span>
+    <h1>Dressing slowly,<br><em>living vividly.</em></h1>
+    <p>Founded on a simple conviction: the pieces you reach for every morning should feel effortless against the skin and outlast every passing trend.</p>
+  </div>
+</section>
+
+<!-- 2. ASYMMETRIC MANIFESTO & DIPTYCH -->
+<section class="about-manifesto">
+  <div class="manifesto-inner">
+    <div class="manifesto-text">
+      <span class="ed-kicker">Our Philosophy</span>
+      <h2>Quiet elegance without<br><em>the unnecessary noise.</em></h2>
+      <p>
+        Verzelo began with a single square of mulberry silk — woven with enough weight to drape cleanly, yet light enough to carry through all four seasons. From that first piece, our studio expanded into brushed cashmere wraps, architectural outerwear, and breathable everyday essentials.
+      </p>
+      <p>
+        We skip seasonal excess in favor of deliberate, small-batch capsules. Every seam, rolled hem, and natural dye bath is chosen so your wardrobe grows richer the longer you wear it.
+      </p>
+      <a href="/verzelo/products/" class="ed-underline-link">
+        Explore the Collection <i class="fa fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <div class="manifesto-diptych">
+      <figure class="diptych-tall">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=85" alt="Verzelo editorial silhouette" loading="lazy">
+      </figure>
+      <figure class="diptych-offset">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1000&q=85" alt="Natural textiles and tailoring details" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3. INTERACTIVE "FROM FIBER TO FINISH" ATELIER JOURNEY (DARK FULL-BLEED) -->
+<section class="atelier-journey">
+  <div class="journey-inner">
+    <div class="journey-head">
+      <div>
+        <span class="ed-kicker light">How Each Piece Is Made</span>
+        <h2>From raw fiber<br><em>to your wardrobe.</em></h2>
+      </div>
+      <p class="journey-note">Select a stage to explore our studio process.</p>
+    </div>
+
+    <div class="journey-grid">
+      <div class="journey-steps" role="tablist">
+        <button type="button" class="j-step is-active"
+                data-img="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=85"
+                data-caption="Grade-6A mulberry silk, Belgian flax linen, and long-staple Pima cotton selected directly from heritage mills.">
+          <span class="j-num">01</span>
+          <div>
+            <strong>Natural Fiber Sourcing</strong>
+            <p>Only breathable, biodegradable natural fibers with traceable mill origins.</p>
+          </div>
+        </button>
+
+        <button type="button" class="j-step"
+                data-img="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85"
+                data-caption="Each capsule is cut in deliberate small runs to eliminate deadstock and preserve pattern precision.">
+          <span class="j-num">02</span>
+          <div>
+            <strong>Small-Batch Craft</strong>
+            <p>Limited production runs ensure every silhouette receives unhurried attention.</p>
+          </div>
+        </button>
+
+        <button type="button" class="j-step"
+                data-img="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=1200&q=85"
+                data-caption="Signature silk scarves are finished with delicate hand-rolled edges that frame every fold cleanly.">
+          <span class="j-num">03</span>
+          <div>
+            <strong>Hand-Finished Details</strong>
+            <p>Rolled silk hems, horn buttons, and French seams designed to age gracefully.</p>
+          </div>
+        </button>
+
+        <button type="button" class="j-step"
+                data-img="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85"
+                data-caption="Wrapped in plastic-free archival tissue and dispatched swiftly with 14-day effortless returns.">
+          <span class="j-num">04</span>
+          <div>
+            <strong>Archival Packaging</strong>
+            <p>Recyclable linen-textured wraps crafted to protect your piece for years.</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="journey-stage">
+        <div class="journey-photo">
+          <img id="journeyImg" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=85" alt="Verzelo craftsmanship stage" loading="lazy">
+        </div>
+        <p class="journey-caption" id="journeyCaption">
+          Grade-6A mulberry silk, Belgian flax linen, and long-staple Pima cotton selected directly from heritage mills.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HAIRLINE METRICS RIBBON (ZERO BOXES) -->
+<section class="about-metrics">
+  <div class="metrics-inner">
+    <div class="metric-col">
+      <strong>100%</strong>
+      <span>Natural-first fiber philosophy</span>
+    </div>
+    <div class="metric-col">
+      <strong>Small-Batch</strong>
+      <span>Limited seasonal capsule runs</span>
+    </div>
+    <div class="metric-col">
+      <strong>14 Days</strong>
+      <span>Frictionless returns &amp; exchanges</span>
+    </div>
+    <div class="metric-col">
+      <strong>24/7</strong>
+      <span>Personal styling &amp; sizing care</span>
+    </div>
+  </div>
+</section>
+
+<!-- 5. EDITORIAL QUOTE & CTA -->
+<section class="about-closing">
+  <div class="closing-inner">
+    <blockquote>“Style shouldn’t shout to be remembered. It should move with you, effortlessly.”</blockquote>
+    <div class="closing-actions">
+      <a href="/verzelo/products/" class="ed-solid-btn">Shop New Season <i class="fa fa-arrow-right"></i></a>
+      <a href="/verzelo/contact/" class="ed-underline-link">Visit or Write Us <i class="fa fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+
+    <section class="newsletter-promo">
+      <div class="promo-container">
+        <div class="promo-text">
+          <span class="promo-kicker">Private Access</span>
+          <h2>First word on new drops<br><em>&amp; private seasonal edits.</em></h2>
+        </div>
+        <form class="promo-form" id="newsletterPromoForm">
+          <div class="input-group">
+            <i class="fa fa-envelope"></i>
+            <input type="email" class="promo-input" placeholder="Your email address" required>
+          </div>
+          <button type="submit" class="promo-btn">Join the List <i class="fa fa-arrow-right"></i></button>
+          <p class="promo-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-top py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Information Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Information</h3>
+          <ul>
+            <li><a href="/verzelo/">Home</a></li>
+            <li><a href="/verzelo/policy/">Terms & Conditions</a></li>
+            <li><a href="/verzelo/policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- My Account Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>My Account</h3>
+          <ul>
+            
+              <li><a href="/verzelo/login">Login</a></li>
+              <li><a href="/verzelo/signup">Register</a></li>
+            
+            <li><a href="/verzelo/cart/">Cart</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Contact</h3>
+          <ul class="contact-list">
+            <li><i class="fa fa-map-marker"></i> 1234 Fashion Ave, NY</li>
+            <li><i class="fa fa-phone"></i> (0126) 922-0162</li>
+            <li><i class="fa fa-envelope"></i> support@verzelo.com</li>
+          </ul>
+          <div class="footer-social mt-3">
+            <a href="https://www.facebook.com/profile.php?id=61573054568265"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.instagram.com/officialverzelo/"><i class="fa fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@officialverzelo"><i class="fa fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Newsletter</h3>
+          <p>Subscribe for the latest updates and offers.</p>
+          <form class="newsletter-form d-flex">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit"><i class="fa fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">© 2026 Verzelo. All Rights Reserved.</p>
+      <div class="payment-icons">
+        <i class="fa fa-cc-visa"></i>
+        <i class="fa fa-cc-mastercard"></i>
+        <i class="fa fa-cc-amex"></i>
+        <i class="fa fa-cc-paypal"></i>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="back-to-top"><i class="fa fa-arrow-up"></i></a>
+</footer>
+
+
+  
+  
+    <script src="/verzelo/static/js/layout.js" defer></script>
+     <!-- noUiSlider JS for the dual‐thumb slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.js"
+          integrity="sha512-6U7BIgHb5J+3TvQDxMgLfvwlA94GhMXcYaFkg+o2nyH45GzhYty/5HsP2HBUxHdCjcI+sBNTKtaXRMlRbG/deQ=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const steps = document.querySelectorAll(".j-step");
+      const img = document.getElementById("journeyImg");
+      const caption = document.getElementById("journeyCaption");
+      steps.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          steps.forEach((s) => s.classList.toggle("is-active", s === btn));
+          if (caption && btn.dataset.caption) caption.textContent = btn.dataset.caption;
+          if (img && btn.dataset.img) {
+            img.classList.add("is-fading");
+            setTimeout(() => {
+              img.src = btn.dataset.img;
+              img.onload = () => img.classList.remove("is-fading");
+              setTimeout(() => img.classList.remove("is-fading"), 220);
+            }, 130);
+          }
+        });
+      });
+    });
+  </script>
+
+
+<script>
+document.addEventListener('submit', function (event) {
+  event.preventDefault();
+  window.alert('This is a static preview. This feature is available in the live app.');
+});
+</script>
+</body>
+</html>

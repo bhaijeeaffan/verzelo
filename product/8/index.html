@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Obsidian Wool Blend Overcoat — Verzelo</title>
+
+  
+
+  <!-- noUiSlider CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.css"
+    integrity="sha512-y8gN3ed4Iu+PzJbYqitFsflazLXGIJ+3Zqp4rRf5cRFsZ8G+xDaTX8DtJgUezoMKsGrlTTUWhqBxPprjgNmEdw=="
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="/verzelo/static/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="/verzelo/static/css/layout.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/verzelo/>
+  <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/verzelo/>
+  <!-- Filter sidebar styles -->
+  <link rel="stylesheet" href="/verzelo/static/css/filter.css">
+
+  
+  <meta name="description" content="Full-length minimalist overcoat cut with dropped shoulders, concealed placket, and satin-twill lining for smooth layering.">
+  <link rel="stylesheet" href="/verzelo/static/css/product_detail.css">
+
+</head>
+<body>
+<aside style="position:relative;z-index:10000;padding:10px 16px;background:#1f2937;color:white;text-align:center;font:14px/1.5 sans-serif">
+  Static preview: browsing is available, but search, accounts, cart, checkout, and forms need the live app.
+</aside>
+
+  <div class="top-bar" id="promoBar">
+    Sign up and get 20% off your first order.
+    <a href="/verzelo/signup">Sign Up Now</a>
+    <button class="close-btn" onclick="document.getElementById('promoBar').style.display='none'">&times;</button>
+  </div>
+
+  <header class="main-nav">
+    <div class="nav-container">
+      <a href="/verzelo/" class="logo">VERZELO</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fa fa-bars"></i>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="/verzelo/products/">Shop</a></li>
+        <li><a href="/verzelo/about">About</a></li>
+        <li><a href="/verzelo/policy/">Policy</a></li>
+        <li><a href="/verzelo/contact/">Contact</a></li>
+        <li class="mobile-only-search">
+          <form class="mobile-nav-search" action="/verzelo/products/" method="get">
+            <input type="search" name="q" placeholder="Search collection…" required>
+            <button type="submit" aria-label="Search"><i class="fa fa-search"></i></button>
+          </form>
+        </li>
+      </ul>
+      <form class="nav-search" action="/verzelo/products/" method="get">
+        <input type="search" name="q" placeholder="Search for products…" required>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+      
+
+
+
+      <div class="nav-icons">
+        <a href="/verzelo/login" title="My Orders">
+          <i class="fas fa-box-open"></i>
+        </a>
+      
+        <a href="/verzelo/cart/" class="cart-icon">
+          <i class="fa fa-shopping-cart"></i>
+          
+        </a>
+
+       <div class="dropdown">
+          <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+            <i class="fa fa-user-circle"></i>
+          </a>
+        <div id="userDropdown" class="dropdown-menu">
+          
+            <a href="/verzelo/login" class="dropdown-item">Login</a>
+            <a href="/verzelo/signup" class="dropdown-item">Sign Up</a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="site-main">
+    
+      
+    
+
+    
+  <div class="breadcrumb-wrapper">
+    <nav class="breadcrumb-nav">
+      <a href="/verzelo/">Home</a>
+      
+        <span>&gt;</span>
+        
+          <a href="/verzelo/products/">Product</a>
+        
+      
+        <span>&gt;</span>
+        
+          <span class="current-page">8</span>
+        
+      
+    </nav>
+  </div>
+
+
+
+    
+<!-- 1. FRAMELESS SPLIT PRODUCT SHOWCASE -->
+<section class="pd-showcase">
+  <!-- LEFT: EDITORIAL GALLERY -->
+  <div class="pd-gallery">
+    <div class="pd-main-frame">
+      <img id="mainImage" src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Obsidian Wool Blend Overcoat" fetchpriority="high">
+      
+        <span class="pd-badge">New Season</span>
+      
+    </div>
+
+    
+    <div class="pd-thumbs" id="thumbnailSlider">
+      
+        
+        <button type="button" class="pd-thumb is-active" onclick="changeMainImage('https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85', this)">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Obsidian Wool Blend Overcoat view 1" loading="lazy">
+        </button>
+      
+        
+        <button type="button" class="pd-thumb " onclick="changeMainImage('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85', this)">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Obsidian Wool Blend Overcoat view 2" loading="lazy">
+        </button>
+      
+    </div>
+    
+  </div>
+
+  <!-- RIGHT: STICKY EDITORIAL INFO -->
+  <div class="pd-info">
+    <div class="pd-info-sticky">
+      <div class="pd-eyebrow-row">
+        <a href="/verzelo/products/?category=Tailored+Outerwear" class="pd-kicker">Tailored Outerwear</a>
+        <span class="pd-stock">In Stock</span>
+      </div>
+
+      <h1 class="pd-title">Obsidian Wool Blend Overcoat</h1>
+
+      <div class="pd-price-rating">
+        <div class="pd-pricing">
+          <span class="pd-current">$265</span>
+          
+        </div>
+        <a href="#reviewsSection" class="pd-rating-link">
+          <i class="fa fa-star"></i>
+          <span>0 reviews</span>
+        </a>
+      </div>
+
+      <p class="pd-desc">Full-length minimalist overcoat cut with dropped shoulders, concealed placket, and satin-twill lining for smooth layering.</p>
+
+      <form method="POST" action="/verzelo/cart/add" class="pd-form">
+        <input type="hidden" name="product_id" value="8">
+        <input type="hidden" name="product_name" value="Obsidian Wool Blend Overcoat">
+        <input type="hidden" name="product_price" value="265.0">
+        <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+        <input type="hidden" name="color" id="formColor" value="#141312">
+        <input type="hidden" name="size" id="selectedSize" value="Small">
+
+        
+        <div class="pd-option-group">
+          <span class="pd-label">Tone</span>
+          <div class="pd-colors">
+            
+            <button type="button" class="pd-swatch is-active"
+                    style="background-color: #141312;"
+                    data-color="#141312"
+                    aria-label="Select tone #141312"></button>
+            
+            <button type="button" class="pd-swatch "
+                    style="background-color: #3d3a37;"
+                    data-color="#3d3a37"
+                    aria-label="Select tone #3d3a37"></button>
+            
+          </div>
+        </div>
+        
+
+        <div class="pd-option-group">
+          <span class="pd-label">Size</span>
+          <div class="pd-sizes">
+            
+            
+            <button type="button" class="pd-size-btn is-active" data-size="Small">Small</button>
+            
+            <button type="button" class="pd-size-btn " data-size="Medium">Medium</button>
+            
+            <button type="button" class="pd-size-btn " data-size="Large">Large</button>
+            
+            <button type="button" class="pd-size-btn " data-size="X-Large">X-Large</button>
+            
+          </div>
+        </div>
+
+        <div class="pd-action-row">
+          <div class="pd-qty">
+            <button type="button" onclick="changeQty(-1)" aria-label="Decrease quantity">−</button>
+            <input type="text" name="quantity" id="quantityInput" value="1" readonly>
+            <button type="button" onclick="changeQty(1)" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="submit" class="pd-add-btn">Add to Bag</button>
+        </div>
+      </form>
+
+      <!-- EDITORIAL ACCORDION (FABRIC, CARE, DISPATCH) -->
+      <div class="pd-accordions">
+        <div class="pd-acc is-open">
+          <button type="button" class="pd-acc-btn">
+            <span>Composition &amp; Craft</span>
+            <i class="fa fa-plus"></i>
+          </button>
+          <div class="pd-acc-body">
+            <p>Crafted in small batches from natural, breathable fibers with clean atelier finishing designed to soften beautifully with wear.</p>
+          </div>
+        </div>
+        <div class="pd-acc">
+          <button type="button" class="pd-acc-btn">
+            <span>Garment Care</span>
+            <i class="fa fa-plus"></i>
+          </button>
+          <div class="pd-acc-body">
+            <p>Gentle cold hand wash or professional dry clean. Lay flat to dry away from direct heat and steam lightly from the reverse side.</p>
+          </div>
+        </div>
+        <div class="pd-acc">
+          <button type="button" class="pd-acc-btn">
+            <span>Delivery &amp; 14-Day Returns</span>
+            <i class="fa fa-plus"></i>
+          </button>
+          <div class="pd-acc-body">
+            <p>Dispatched within 24–48 hours in archival tissue. Complimentary 14-day returns and priority size exchanges on all unworn pieces.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. EDITORIAL CLIENT REVIEWS -->
+<section class="pd-reviews" id="reviewsSection">
+  <div class="pd-reviews-inner">
+    <div class="pd-reviews-head">
+      <div>
+        <span class="pd-kicker">Client Notes</span>
+        <h2>Reviews &amp; Impressions</h2>
+      </div>
+      <div class="pd-reviews-actions">
+        <button type="button" class="pd-sort-btn" id="sortReviewsBtn">
+          <i class="fa fa-sliders"></i> <span id="sortLabel">Latest</span>
+        </button>
+        
+          <a href="/verzelo/login" class="pd-write-btn">Sign in to Review</a>
+        
+      </div>
+    </div>
+
+    <div class="pd-review-list" id="reviewList">
+      
+      <p class="pd-no-reviews">No client notes yet. Be the first to share your impression of this piece.</p>
+      
+    </div>
+  </div>
+</section>
+
+<!-- 3. RECOMMENDED RUNWAY ("COMPLETE THE LOOK") -->
+<section class="pd-recommended">
+  <div class="pd-rec-inner">
+    <div class="pd-rec-head">
+      <div>
+        <span class="pd-kicker">Curated Pairing</span>
+        <h2>Complete the Look</h2>
+      </div>
+      <a href="/verzelo/products/" class="pd-underline">Explore All <i class="fa fa-arrow-right"></i></a>
+    </div>
+
+    <div class="pd-rec-grid">
+      
+      <article class="rec-item">
+        <a href="/verzelo/product/1" class="rec-media">
+          <img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Amalfi Mulberry Silk Scarf" loading="lazy">
+        </a>
+        <div class="rec-meta">
+          <span class="rec-cat">Silk Scarves</span>
+          <span class="rec-price">$68</span>
+        </div>
+        <h3><a href="/verzelo/product/1">Amalfi Mulberry Silk Scarf</a></h3>
+      </article>
+      
+      <article class="rec-item">
+        <a href="/verzelo/product/2" class="rec-media">
+          <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Sienna Botanical Silk Twill" loading="lazy">
+        </a>
+        <div class="rec-meta">
+          <span class="rec-cat">Silk Scarves</span>
+          <span class="rec-price">$62</span>
+        </div>
+        <h3><a href="/verzelo/product/2">Sienna Botanical Silk Twill</a></h3>
+      </article>
+      
+      <article class="rec-item">
+        <a href="/verzelo/product/3" class="rec-media">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Noir Atelier Neck Square" loading="lazy">
+        </a>
+        <div class="rec-meta">
+          <span class="rec-cat">Silk Scarves</span>
+          <span class="rec-price">$54</span>
+        </div>
+        <h3><a href="/verzelo/product/3">Noir Atelier Neck Square</a></h3>
+      </article>
+      
+      <article class="rec-item">
+        <a href="/verzelo/product/4" class="rec-media">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Oatmeal Cashmere Travel Wrap" loading="lazy">
+        </a>
+        <div class="rec-meta">
+          <span class="rec-cat">Cashmere &amp; Wraps</span>
+          <span class="rec-price">$135</span>
+        </div>
+        <h3><a href="/verzelo/product/4">Oatmeal Cashmere Travel Wrap</a></h3>
+      </article>
+      
+    </div>
+  </div>
+</section>
+
+<!-- REVIEW MODAL -->
+<div id="reviewModal" class="rv-modal" aria-hidden="true">
+  <div class="rv-modal-box">
+    <button type="button" class="rv-close" id="closeReviewModal" aria-label="Close"><i class="fa fa-times"></i></button>
+    <span class="pd-kicker">Share Your Impression</span>
+    <h3>Write a Review</h3>
+    <form id="reviewForm" action="/verzelo/login" method="POST">
+      <div class="rv-field">
+        <label>Your Rating</label>
+        <input type="hidden" name="rating" id="ratingInput" value="5" required>
+        <div class="rv-star-picker" id="starPicker">
+          
+          <button type="button" data-value="1" class="is-on" aria-label="1 stars"><i class="fa fa-star"></i></button>
+          
+          <button type="button" data-value="2" class="is-on" aria-label="2 stars"><i class="fa fa-star"></i></button>
+          
+          <button type="button" data-value="3" class="is-on" aria-label="3 stars"><i class="fa fa-star"></i></button>
+          
+          <button type="button" data-value="4" class="is-on" aria-label="4 stars"><i class="fa fa-star"></i></button>
+          
+          <button type="button" data-value="5" class="is-on" aria-label="5 stars"><i class="fa fa-star"></i></button>
+          
+        </div>
+      </div>
+
+      <div class="rv-field">
+        <label for="comment">Your Note</label>
+        <textarea name="comment" id="comment" rows="4" placeholder="How does the fabric, fit, and drape feel?" required></textarea>
+      </div>
+
+      <button type="submit" class="pd-add-btn">Publish Note</button>
+    </form>
+  </div>
+</div>
+
+
+    <section class="newsletter-promo">
+      <div class="promo-container">
+        <div class="promo-text">
+          <span class="promo-kicker">Private Access</span>
+          <h2>First word on new drops<br><em>&amp; private seasonal edits.</em></h2>
+        </div>
+        <form class="promo-form" id="newsletterPromoForm">
+          <div class="input-group">
+            <i class="fa fa-envelope"></i>
+            <input type="email" class="promo-input" placeholder="Your email address" required>
+          </div>
+          <button type="submit" class="promo-btn">Join the List <i class="fa fa-arrow-right"></i></button>
+          <p class="promo-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-top py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Information Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Information</h3>
+          <ul>
+            <li><a href="/verzelo/">Home</a></li>
+            <li><a href="/verzelo/policy/">Terms & Conditions</a></li>
+            <li><a href="/verzelo/policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- My Account Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>My Account</h3>
+          <ul>
+            
+              <li><a href="/verzelo/login">Login</a></li>
+              <li><a href="/verzelo/signup">Register</a></li>
+            
+            <li><a href="/verzelo/cart/">Cart</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Contact</h3>
+          <ul class="contact-list">
+            <li><i class="fa fa-map-marker"></i> 1234 Fashion Ave, NY</li>
+            <li><i class="fa fa-phone"></i> (0126) 922-0162</li>
+            <li><i class="fa fa-envelope"></i> support@verzelo.com</li>
+          </ul>
+          <div class="footer-social mt-3">
+            <a href="https://www.facebook.com/profile.php?id=61573054568265"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.instagram.com/officialverzelo/"><i class="fa fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@officialverzelo"><i class="fa fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Newsletter</h3>
+          <p>Subscribe for the latest updates and offers.</p>
+          <form class="newsletter-form d-flex">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit"><i class="fa fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">© 2026 Verzelo. All Rights Reserved.</p>
+      <div class="payment-icons">
+        <i class="fa fa-cc-visa"></i>
+        <i class="fa fa-cc-mastercard"></i>
+        <i class="fa fa-cc-amex"></i>
+        <i class="fa fa-cc-paypal"></i>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="back-to-top"><i class="fa fa-arrow-up"></i></a>
+</footer>
+
+
+  
+  
+    <script src="/verzelo/static/js/layout.js" defer></script>
+     <!-- noUiSlider JS for the dual‐thumb slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.js"
+          integrity="sha512-6U7BIgHb5J+3TvQDxMgLfvwlA94GhMXcYaFkg+o2nyH45GzhYty/5HsP2HBUxHdCjcI+sBNTKtaXRMlRbG/deQ=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <script>
+    function changeMainImage(src, el) {
+      const main = document.getElementById("mainImage");
+      if (main) main.src = src;
+      document.querySelectorAll(".pd-thumb").forEach((t) => t.classList.remove("is-active"));
+      el?.classList.add("is-active");
+    }
+
+    function changeQty(delta) {
+      const input = document.getElementById("quantityInput");
+      if (!input) return;
+      const next = Math.max(1, (parseInt(input.value, 10) || 1) + delta);
+      input.value = next;
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // Swatch picker
+      const colorInput = document.getElementById("formColor");
+      document.querySelectorAll(".pd-swatch").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".pd-swatch").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          if (colorInput) colorInput.value = btn.dataset.color || "Default";
+        });
+      });
+
+      // Size picker
+      const sizeInput = document.getElementById("selectedSize");
+      document.querySelectorAll(".pd-size-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".pd-size-btn").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          if (sizeInput) sizeInput.value = btn.dataset.size || "One Size";
+        });
+      });
+
+      // Accordions
+      document.querySelectorAll(".pd-acc-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          btn.closest(".pd-acc")?.classList.toggle("is-open");
+        });
+      });
+
+      // Sort reviews toggle
+      document.getElementById("sortReviewsBtn")?.addEventListener("click", () => {
+        const list = document.getElementById("reviewList");
+        const label = document.getElementById("sortLabel");
+        if (!list) return;
+        Array.from(list.children).reverse().forEach((el) => list.appendChild(el));
+        if (label) label.textContent = label.textContent === "Latest" ? "Oldest" : "Latest";
+      });
+
+      // Review modal & star picker
+      const modal = document.getElementById("reviewModal");
+      document.getElementById("openReviewModal")?.addEventListener("click", () => modal?.classList.add("is-open"));
+      document.getElementById("closeReviewModal")?.addEventListener("click", () => modal?.classList.remove("is-open"));
+      modal?.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("is-open"); });
+
+      const ratingInput = document.getElementById("ratingInput");
+      const starBtns = document.querySelectorAll("#starPicker button");
+      starBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const val = Number(btn.dataset.value);
+          if (ratingInput) ratingInput.value = val;
+          starBtns.forEach((b) => b.classList.toggle("is-on", Number(b.dataset.value) <= val));
+        });
+      });
+    });
+  </script>
+
+
+<script>
+document.addEventListener('submit', function (event) {
+  event.preventDefault();
+  window.alert('This is a static preview. This feature is available in the live app.');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Client Care &amp; Policies — Verzelo</title>
+
+  
+
+  <!-- noUiSlider CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.css"
+    integrity="sha512-y8gN3ed4Iu+PzJbYqitFsflazLXGIJ+3Zqp4rRf5cRFsZ8G+xDaTX8DtJgUezoMKsGrlTTUWhqBxPprjgNmEdw=="
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="/verzelo/static/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="/verzelo/static/css/layout.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/verzelo/>
+  <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/verzelo/>
+  <!-- Filter sidebar styles -->
+  <link rel="stylesheet" href="/verzelo/static/css/filter.css">
+
+  
+  <meta name="description" content="Verzelo shipping, 14-day returns, privacy stewardship, and terms of service — clearly written for effortless peace of mind.">
+  <link rel="stylesheet" href="/verzelo/static/css/policy.css" />
+
+</head>
+<body>
+<aside style="position:relative;z-index:10000;padding:10px 16px;background:#1f2937;color:white;text-align:center;font:14px/1.5 sans-serif">
+  Static preview: browsing is available, but search, accounts, cart, checkout, and forms need the live app.
+</aside>
+
+  <div class="top-bar" id="promoBar">
+    Sign up and get 20% off your first order.
+    <a href="/verzelo/signup">Sign Up Now</a>
+    <button class="close-btn" onclick="document.getElementById('promoBar').style.display='none'">&times;</button>
+  </div>
+
+  <header class="main-nav">
+    <div class="nav-container">
+      <a href="/verzelo/" class="logo">VERZELO</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fa fa-bars"></i>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="/verzelo/products/">Shop</a></li>
+        <li><a href="/verzelo/about">About</a></li>
+        <li><a href="/verzelo/policy/">Policy</a></li>
+        <li><a href="/verzelo/contact/">Contact</a></li>
+        <li class="mobile-only-search">
+          <form class="mobile-nav-search" action="/verzelo/products/" method="get">
+            <input type="search" name="q" placeholder="Search collection…" required>
+            <button type="submit" aria-label="Search"><i class="fa fa-search"></i></button>
+          </form>
+        </li>
+      </ul>
+      <form class="nav-search" action="/verzelo/products/" method="get">
+        <input type="search" name="q" placeholder="Search for products…" required>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+      
+
+
+
+      <div class="nav-icons">
+        <a href="/verzelo/login" title="My Orders">
+          <i class="fas fa-box-open"></i>
+        </a>
+      
+        <a href="/verzelo/cart/" class="cart-icon">
+          <i class="fa fa-shopping-cart"></i>
+          
+        </a>
+
+       <div class="dropdown">
+          <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+            <i class="fa fa-user-circle"></i>
+          </a>
+        <div id="userDropdown" class="dropdown-menu">
+          
+            <a href="/verzelo/login" class="dropdown-item">Login</a>
+            <a href="/verzelo/signup" class="dropdown-item">Sign Up</a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="site-main">
+    
+      
+    
+
+    
+
+
+    
+<!-- 1. FULL-BLEED EDITORIAL HEADER -->
+<section class="policy-hero">
+  <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1920&q=85" alt="Verzelo client care and standards" fetchpriority="high">
+  <div class="policy-hero-scrim"></div>
+  <div class="policy-hero-inner">
+    <span class="pol-kicker light">Client Care &amp; Transparency</span>
+    <h1>Our Policies,<br><em>written clearly.</em></h1>
+    <p>Everything you need to know about dispatch timelines, 14-day returns, privacy protection, and garment care — with zero fine-print friction.</p>
+  </div>
+</section>
+
+<!-- 2. STICKY INDEX + HAIRLINE EDITORIAL POLICY CHAPTERS (ZERO BOXES) -->
+<section class="policy-layout">
+  <aside class="policy-index" aria-label="Policy sections">
+    <span class="pol-kicker">On This Page</span>
+    <nav class="index-nav">
+      <a href="#shipping" class="is-active"><span>01</span> Shipping &amp; Dispatch</a>
+      <a href="#returns"><span>02</span> Returns &amp; Exchanges</a>
+      <a href="#privacy"><span>03</span> Privacy Stewardship</a>
+      <a href="#terms"><span>04</span> Terms of Atelier</a>
+      <a href="#faq"><span>05</span> Quick Answers</a>
+    </nav>
+    <div class="index-help">
+      <p>Have a specific order question?</p>
+      <a href="/verzelo/contact/" class="pol-underline">Message Concierge <i class="fa fa-arrow-right"></i></a>
+    </div>
+  </aside>
+
+  <div class="policy-chapters">
+    <article class="policy-chapter" id="shipping">
+      <div class="chapter-meta">
+        <span class="chapter-num">01</span>
+        <h2>Shipping &amp; Dispatch</h2>
+      </div>
+      <p class="chapter-lead">
+        Every Verzelo order is inspected, hand-wrapped in archival tissue, and dispatched within 24 to 48 business hours.
+      </p>
+      <dl class="policy-specs">
+        <div>
+          <dt>Domestic Express</dt>
+          <dd>3–5 business days with real-time tracking sent the moment your parcel leaves our studio.</dd>
+        </div>
+        <div>
+          <dt>International Courier</dt>
+          <dd>7–14 business days via insured air partners, with full doorstep visibility.</dd>
+        </div>
+        <div>
+          <dt>Complimentary Delivery</dt>
+          <dd>Orders above $150 qualify automatically for complimentary express shipping.</dd>
+        </div>
+      </dl>
+    </article>
+
+    <article class="policy-chapter" id="returns">
+      <div class="chapter-meta">
+        <span class="chapter-num">02</span>
+        <h2>Returns &amp; Exchanges</h2>
+      </div>
+      <p class="chapter-lead">
+        We want every piece to feel unmistakable in your wardrobe. If something isn’t quite right, you have 14 days from delivery to return or exchange it.
+      </p>
+      <dl class="policy-specs">
+        <div>
+          <dt>Eligibility</dt>
+          <dd>Pieces must be unworn, unwashed, with original woven tags and archival wrapping intact.</dd>
+        </div>
+        <div>
+          <dt>Refund Timing</dt>
+          <dd>Issued to your original payment method within 5–7 business days of studio inspection.</dd>
+        </div>
+        <div>
+          <dt>Complimentary Size Swaps</dt>
+          <dd>Need a different size or shade? Reach out to our concierge for a priority exchange.</dd>
+        </div>
+      </dl>
+    </article>
+
+    <article class="policy-chapter" id="privacy">
+      <div class="chapter-meta">
+        <span class="chapter-num">03</span>
+        <h2>Privacy Stewardship</h2>
+      </div>
+      <p class="chapter-lead">
+        Your personal information is treated with quiet respect. We collect only what is needed to fulfill your orders and personalize your experience.
+      </p>
+      <dl class="policy-specs">
+        <div>
+          <dt>Encrypted Checkout</dt>
+          <dd>All account and payment traffic is protected end-to-end with modern TLS/SSL encryption.</dd>
+        </div>
+        <div>
+          <dt>Zero Data Resale</dt>
+          <dd>We never sell, rent, or trade your email, address, or purchase history to third-party brokers.</dd>
+        </div>
+        <div>
+          <dt>Full Control</dt>
+          <dd>Request an export or deletion of your account data at any time via support@verzelo.com.</dd>
+        </div>
+      </dl>
+    </article>
+
+    <article class="policy-chapter" id="terms">
+      <div class="chapter-meta">
+        <span class="chapter-num">04</span>
+        <h2>Terms of Atelier</h2>
+      </div>
+      <p class="chapter-lead">
+        By browsing or purchasing from Verzelo, you agree to use our platform honestly and respect the intellectual property of our designs and photography.
+      </p>
+      <dl class="policy-specs">
+        <div>
+          <dt>Account Accuracy</dt>
+          <dd>Please maintain accurate shipping and contact details so deliveries arrive without delay.</dd>
+        </div>
+        <div>
+          <dt>Authorized Purchases</dt>
+          <dd>Verzelo pieces are crafted for personal wardrobes; unauthorized commercial resale is prohibited.</dd>
+        </div>
+        <div>
+          <dt>Pricing &amp; Availability</dt>
+          <dd>Because we produce in small batches, archive items may sell out quickly without notice.</dd>
+        </div>
+      </dl>
+    </article>
+
+    <!-- 3. INTERACTIVE QUICK-ANSWERS ACCORDION (NEW UX SECTION) -->
+    <section class="policy-faq" id="faq">
+      <span class="pol-kicker">Interactive Guide</span>
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-list">
+        <div class="faq-item is-open">
+          <button type="button" class="faq-trigger" aria-expanded="true">
+            <span>How do I care for my mulberry silk scarf?</span>
+            <i class="fa fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>Hand wash gently in cool water with a pH-neutral silk detergent, or dry clean professionally. Never wring — roll flat in a clean cotton towel to absorb moisture and steam lightly from the reverse side.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Can I modify or cancel my order after placing it?</span>
+            <i class="fa fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>Yes — write to us within 6 hours of ordering via our Contact page or email support@verzelo.com with your order number and we will adjust it before dispatch.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Do orders arrive gift-ready?</span>
+            <i class="fa fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>Every Verzelo piece is wrapped in signature linen-textured tissue with zero price tags on the outer presentation, ready to gift straight out of the parcel.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>How do I initiate a 14-day return or exchange?</span>
+            <i class="fa fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>Simply send your order number and preferred resolution (refund or size swap) through our Contact page. Our concierge replies within 24 hours with simple return instructions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+
+    <section class="newsletter-promo">
+      <div class="promo-container">
+        <div class="promo-text">
+          <span class="promo-kicker">Private Access</span>
+          <h2>First word on new drops<br><em>&amp; private seasonal edits.</em></h2>
+        </div>
+        <form class="promo-form" id="newsletterPromoForm">
+          <div class="input-group">
+            <i class="fa fa-envelope"></i>
+            <input type="email" class="promo-input" placeholder="Your email address" required>
+          </div>
+          <button type="submit" class="promo-btn">Join the List <i class="fa fa-arrow-right"></i></button>
+          <p class="promo-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-top py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Information Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Information</h3>
+          <ul>
+            <li><a href="/verzelo/">Home</a></li>
+            <li><a href="/verzelo/policy/">Terms & Conditions</a></li>
+            <li><a href="/verzelo/policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- My Account Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>My Account</h3>
+          <ul>
+            
+              <li><a href="/verzelo/login">Login</a></li>
+              <li><a href="/verzelo/signup">Register</a></li>
+            
+            <li><a href="/verzelo/cart/">Cart</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Contact</h3>
+          <ul class="contact-list">
+            <li><i class="fa fa-map-marker"></i> 1234 Fashion Ave, NY</li>
+            <li><i class="fa fa-phone"></i> (0126) 922-0162</li>
+            <li><i class="fa fa-envelope"></i> support@verzelo.com</li>
+          </ul>
+          <div class="footer-social mt-3">
+            <a href="https://www.facebook.com/profile.php?id=61573054568265"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.instagram.com/officialverzelo/"><i class="fa fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@officialverzelo"><i class="fa fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Newsletter</h3>
+          <p>Subscribe for the latest updates and offers.</p>
+          <form class="newsletter-form d-flex">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit"><i class="fa fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">© 2026 Verzelo. All Rights Reserved.</p>
+      <div class="payment-icons">
+        <i class="fa fa-cc-visa"></i>
+        <i class="fa fa-cc-mastercard"></i>
+        <i class="fa fa-cc-amex"></i>
+        <i class="fa fa-cc-paypal"></i>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="back-to-top"><i class="fa fa-arrow-up"></i></a>
+</footer>
+
+
+  
+  
+    <script src="/verzelo/static/js/layout.js" defer></script>
+     <!-- noUiSlider JS for the dual‐thumb slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.js"
+          integrity="sha512-6U7BIgHb5J+3TvQDxMgLfvwlA94GhMXcYaFkg+o2nyH45GzhYty/5HsP2HBUxHdCjcI+sBNTKtaXRMlRbG/deQ=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Interactive FAQ Accordion
+      document.querySelectorAll(".faq-trigger").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = btn.closest(".faq-item");
+          const isOpen = item.classList.toggle("is-open");
+          btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+      });
+
+      // Active Index Highlight on Scroll
+      const links = document.querySelectorAll(".index-nav a");
+      const sections = Array.from(links).map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+      const onScroll = () => {
+        const y = window.scrollY + 180;
+        let current = sections[0]?.id;
+        sections.forEach((sec) => {
+          if (sec.offsetTop <= y) current = sec.id;
+        });
+        links.forEach((a) => a.classList.toggle("is-active", a.getAttribute("href") === "#" + current));
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+    });
+  </script>
+
+
+<script>
+document.addEventListener('submit', function (event) {
+  event.preventDefault();
+  window.alert('This is a static preview. This feature is available in the live app.');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Shop the Collection — Verzelo</title>
+
+  
+
+  <!-- noUiSlider CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.css"
+    integrity="sha512-y8gN3ed4Iu+PzJbYqitFsflazLXGIJ+3Zqp4rRf5cRFsZ8G+xDaTX8DtJgUezoMKsGrlTTUWhqBxPprjgNmEdw=="
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="/verzelo/static/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="/verzelo/static/css/layout.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/verzelo/>
+  <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/verzelo/>
+  <!-- Filter sidebar styles -->
+  <link rel="stylesheet" href="/verzelo/static/css/filter.css">
+
+  
+  <meta name="description" content="Explore the Verzelo collection — hand-rolled silk scarves, brushed cashmere wraps, tailored outerwear, and breathable everyday essentials.">
+  <link rel="stylesheet" href="/verzelo/static/css/products.css" />
+
+</head>
+<body>
+<aside style="position:relative;z-index:10000;padding:10px 16px;background:#1f2937;color:white;text-align:center;font:14px/1.5 sans-serif">
+  Static preview: browsing is available, but search, accounts, cart, checkout, and forms need the live app.
+</aside>
+
+  <div class="top-bar" id="promoBar">
+    Sign up and get 20% off your first order.
+    <a href="/verzelo/signup">Sign Up Now</a>
+    <button class="close-btn" onclick="document.getElementById('promoBar').style.display='none'">&times;</button>
+  </div>
+
+  <header class="main-nav">
+    <div class="nav-container">
+      <a href="/verzelo/" class="logo">VERZELO</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fa fa-bars"></i>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="/verzelo/products/">Shop</a></li>
+        <li><a href="/verzelo/about">About</a></li>
+        <li><a href="/verzelo/policy/">Policy</a></li>
+        <li><a href="/verzelo/contact/">Contact</a></li>
+        <li class="mobile-only-search">
+          <form class="mobile-nav-search" action="/verzelo/products/" method="get">
+            <input type="search" name="q" placeholder="Search collection…" required>
+            <button type="submit" aria-label="Search"><i class="fa fa-search"></i></button>
+          </form>
+        </li>
+      </ul>
+      <form class="nav-search" action="/verzelo/products/" method="get">
+        <input type="search" name="q" placeholder="Search for products…" required>
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+      
+
+
+
+      <div class="nav-icons">
+        <a href="/verzelo/login" title="My Orders">
+          <i class="fas fa-box-open"></i>
+        </a>
+      
+        <a href="/verzelo/cart/" class="cart-icon">
+          <i class="fa fa-shopping-cart"></i>
+          
+        </a>
+
+       <div class="dropdown">
+          <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event)">
+            <i class="fa fa-user-circle"></i>
+          </a>
+        <div id="userDropdown" class="dropdown-menu">
+          
+            <a href="/verzelo/login" class="dropdown-item">Login</a>
+            <a href="/verzelo/signup" class="dropdown-item">Sign Up</a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="site-main">
+    
+      
+    
+
+    
+
+
+    
+
+
+
+
+
+
+
+<!-- 1. FULL-BLEED EDITORIAL SHOP BANNER -->
+<section class="shop-hero">
+  <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="The Complete Collection — Verzelo" fetchpriority="high">
+  <div class="shop-hero-scrim"></div>
+  <div class="shop-hero-inner">
+    <span class="shop-kicker">Verzelo Archive</span>
+    <h1>The Complete Collection</h1>
+    <p>
+      
+        Fluid silhouettes, natural fibers, and small-batch finishes designed for effortless everyday wear.
+      
+    </p>
+  </div>
+</section>
+
+<!-- 2. HORIZONTAL CATEGORY RIBBON (ZERO BOXES) -->
+<nav class="shop-cat-ribbon" aria-label="Collection categories">
+  <div class="shop-cat-inner">
+    <a href="/verzelo/products/?sort=newest" class="cat-link is-active">
+      All Pieces
+    </a>
+    
+      
+      <a href="/verzelo/products/?category=Cashmere+%26+Wraps&amp;sort=newest" class="cat-link ">
+        Cashmere &amp; Wraps
+      </a>
+    
+      
+      <a href="/verzelo/products/?category=Everyday+Essentials&amp;sort=newest" class="cat-link ">
+        Everyday Essentials
+      </a>
+    
+      
+      <a href="/verzelo/products/?category=Silk+Scarves&amp;sort=newest" class="cat-link ">
+        Silk Scarves
+      </a>
+    
+      
+      <a href="/verzelo/products/?category=Tailored+Outerwear&amp;sort=newest" class="cat-link ">
+        Tailored Outerwear
+      </a>
+    
+  </div>
+</nav>
+
+<!-- 3. INTERACTIVE TOOLBAR (FILTER DRAWER + VIEW DENSITY + SORT) -->
+<section class="shop-shell">
+  <div class="shop-toolbar">
+    <div class="toolbar-left">
+      <button type="button" class="filter-drawer-btn" id="openFilterDrawer">
+        <i class="fas fa-sliders-h"></i>
+        <span>Filter &amp; Refine</span>
+      </button>
+
+      
+      
+      <span class="shop-count">
+        1–12 of 12 pieces
+      </span>
+    </div>
+
+    <div class="toolbar-right">
+      <div class="density-toggle" aria-label="Grid density">
+        <button type="button" class="density-btn is-active" data-cols="3" title="Editorial 3-column view">III</button>
+        <button type="button" class="density-btn" data-cols="4" title="Compact 4-column view">IIII</button>
+      </div>
+
+      <form method="get" class="sort-form">
+        <input type="hidden" name="page" value="1">
+        <input type="hidden" name="per_page" value="12">
+        
+        
+        
+        
+        <label for="sortSelect">Sort</label>
+        <select id="sortSelect" name="sort" onchange="this.form.submit()">
+          <option value="newest" selected>Newest First</option>
+          <option value="low_high" >Price: Low to High</option>
+          <option value="high_low" >Price: High to Low</option>
+        </select>
+      </form>
+    </div>
+  </div>
+
+  <!-- ACTIVE FILTER CHIPS -->
+  
+
+  <!-- 4. FRAMELESS EDITORIAL PRODUCT RUNWAY -->
+  <div class="shop-grid cols-3" id="shopProductGrid">
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/12" class="shop-item-link" aria-label="Sculpted Rib Knit Cardigan">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Sculpted Rib Knit Cardigan" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Sculpted Rib Knit Cardigan alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">Bestseller</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="12"
+              data-name="Sculpted Rib Knit Cardigan"
+              data-category="Everyday Essentials"
+              data-price="110.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Fine-ribbed organic cotton-silk cardigan with subtle waist shaping and tonal buttons. Ideal layered solo or under outerwear."
+              data-url="/verzelo/product/12"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="12">
+              <input type="hidden" name="product_name" value="Sculpted Rib Knit Cardigan">
+              <input type="hidden" name="product_price" value="110.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="Small">
+              <input type="hidden" name="color" value="#d6ccc2">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Everyday Essentials</span>
+            <div class="meta-price">
+              <span class="current">$110</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/12">Sculpted Rib Knit Cardigan</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #d6ccc2;"></span>
+            
+              <span class="swatch-dot" style="background: #9c6644;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/11" class="shop-item-link" aria-label="Belgian Linen Resort Shirt">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Belgian Linen Resort Shirt" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Belgian Linen Resort Shirt alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">New</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="11"
+              data-name="Belgian Linen Resort Shirt"
+              data-category="Everyday Essentials"
+              data-price="78.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Pre-washed 100% Belgian flax linen shirt with mother-of-pearl buttons and a fluid, sun-ready drape that softens with every wear."
+              data-url="/verzelo/product/11"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="11">
+              <input type="hidden" name="product_name" value="Belgian Linen Resort Shirt">
+              <input type="hidden" name="product_price" value="78.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="Small">
+              <input type="hidden" name="color" value="#f5ebe0">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Everyday Essentials</span>
+            <div class="meta-price">
+              <span class="current">$78</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/11">Belgian Linen Resort Shirt</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #f5ebe0;"></span>
+            
+              <span class="swatch-dot" style="background: #d5bdaf;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/10" class="shop-item-link" aria-label="Pima Cotton Relaxed Tee">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Pima Cotton Relaxed Tee" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Pima Cotton Relaxed Tee alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge dark">-19%</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="10"
+              data-name="Pima Cotton Relaxed Tee"
+              data-category="Everyday Essentials"
+              data-price="42.0"
+              data-original="52.0"
+              data-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Heavyweight 220gsm combed Peruvian Pima cotton tee with a clean crew neckline and breathable, silk-smooth hand feel."
+              data-url="/verzelo/product/10"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="10">
+              <input type="hidden" name="product_name" value="Pima Cotton Relaxed Tee">
+              <input type="hidden" name="product_price" value="42.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="Small">
+              <input type="hidden" name="color" value="#faf8f5">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Everyday Essentials</span>
+            <div class="meta-price">
+              <span class="current">$42</span>
+              
+                <span class="original">$52</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/10">Pima Cotton Relaxed Tee</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #faf8f5;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+              <span class="swatch-dot" style="background: #b5a89a;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/9" class="shop-item-link" aria-label="Camel Structured Atelier Blazer">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Camel Structured Atelier Blazer" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Camel Structured Atelier Blazer alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">Bestseller</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="9"
+              data-name="Camel Structured Atelier Blazer"
+              data-category="Tailored Outerwear"
+              data-price="195.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Single-breasted sculpted blazer in warm camel wool-linen blend. Effortless drape from studio mornings to dinner."
+              data-url="/verzelo/product/9"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="9">
+              <input type="hidden" name="product_name" value="Camel Structured Atelier Blazer">
+              <input type="hidden" name="product_price" value="195.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="Small">
+              <input type="hidden" name="color" value="#c19a6b">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Tailored Outerwear</span>
+            <div class="meta-price">
+              <span class="current">$195</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/9">Camel Structured Atelier Blazer</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #c19a6b;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/8" class="shop-item-link" aria-label="Obsidian Wool Blend Overcoat">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Obsidian Wool Blend Overcoat" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Obsidian Wool Blend Overcoat alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">New</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="8"
+              data-name="Obsidian Wool Blend Overcoat"
+              data-category="Tailored Outerwear"
+              data-price="265.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Full-length minimalist overcoat cut with dropped shoulders, concealed placket, and satin-twill lining for smooth layering."
+              data-url="/verzelo/product/8"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="8">
+              <input type="hidden" name="product_name" value="Obsidian Wool Blend Overcoat">
+              <input type="hidden" name="product_price" value="265.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="Small">
+              <input type="hidden" name="color" value="#141312">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Tailored Outerwear</span>
+            <div class="meta-price">
+              <span class="current">$265</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/8">Obsidian Wool Blend Overcoat</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+              <span class="swatch-dot" style="background: #3d3a37;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/7" class="shop-item-link" aria-label="Sand Double-Breasted Trench">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Sand Double-Breasted Trench" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Sand Double-Breasted Trench alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge dark">-16%</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="7"
+              data-name="Sand Double-Breasted Trench"
+              data-category="Tailored Outerwear"
+              data-price="240.0"
+              data-original="285.0"
+              data-image="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Architectural fluid trench tailored in water-repellent combed cotton gabardine with horn buttons and a relaxed waist tie."
+              data-url="/verzelo/product/7"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="7">
+              <input type="hidden" name="product_name" value="Sand Double-Breasted Trench">
+              <input type="hidden" name="product_price" value="240.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="Small">
+              <input type="hidden" name="color" value="#d4c3b3">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Tailored Outerwear</span>
+            <div class="meta-price">
+              <span class="current">$240</span>
+              
+                <span class="original">$285</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/7">Sand Double-Breasted Trench</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #d4c3b3;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/6" class="shop-item-link" aria-label="Ivory Brushed Merino Shawl">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Ivory Brushed Merino Shawl" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Ivory Brushed Merino Shawl alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">Bestseller</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="6"
+              data-name="Ivory Brushed Merino Shawl"
+              data-category="Cashmere &amp; Wraps"
+              data-price="88.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Extra-fine merino wool shawl softly brushed for cloud-like loft. Drapes effortlessly over shoulders as evening cools."
+              data-url="/verzelo/product/6"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="6">
+              <input type="hidden" name="product_name" value="Ivory Brushed Merino Shawl">
+              <input type="hidden" name="product_price" value="88.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="One Size">
+              <input type="hidden" name="color" value="#faf8f5">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Cashmere &amp; Wraps</span>
+            <div class="meta-price">
+              <span class="current">$88</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/6">Ivory Brushed Merino Shawl</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #faf8f5;"></span>
+            
+              <span class="swatch-dot" style="background: #d5bdaf;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/5" class="shop-item-link" aria-label="Espresso Ribbed Cashmere Stole">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Espresso Ribbed Cashmere Stole" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Espresso Ribbed Cashmere Stole alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">New</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="5"
+              data-name="Espresso Ribbed Cashmere Stole"
+              data-category="Cashmere &amp; Wraps"
+              data-price="118.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Fine-gauge ribbed knit stole in deep espresso brown. Supple, enveloping, and finished with clean tubular edges."
+              data-url="/verzelo/product/5"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="5">
+              <input type="hidden" name="product_name" value="Espresso Ribbed Cashmere Stole">
+              <input type="hidden" name="product_price" value="118.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="One Size">
+              <input type="hidden" name="color" value="#4a3525">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Cashmere &amp; Wraps</span>
+            <div class="meta-price">
+              <span class="current">$118</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/5">Espresso Ribbed Cashmere Stole</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #4a3525;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/4" class="shop-item-link" aria-label="Oatmeal Cashmere Travel Wrap">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Oatmeal Cashmere Travel Wrap" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Oatmeal Cashmere Travel Wrap alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge dark">-18%</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="4"
+              data-name="Oatmeal Cashmere Travel Wrap"
+              data-category="Cashmere &amp; Wraps"
+              data-price="135.0"
+              data-original="165.0"
+              data-image="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Generously proportioned brushed cashmere-wool wrap knitted for feather-light warmth on crisp mornings and long-haul flights."
+              data-url="/verzelo/product/4"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="4">
+              <input type="hidden" name="product_name" value="Oatmeal Cashmere Travel Wrap">
+              <input type="hidden" name="product_price" value="135.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="One Size">
+              <input type="hidden" name="color" value="#e3d5ca">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Cashmere &amp; Wraps</span>
+            <div class="meta-price">
+              <span class="current">$135</span>
+              
+                <span class="original">$165</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/4">Oatmeal Cashmere Travel Wrap</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #e3d5ca;"></span>
+            
+              <span class="swatch-dot" style="background: #b08968;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/3" class="shop-item-link" aria-label="Noir Atelier Neck Square">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Noir Atelier Neck Square" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Noir Atelier Neck Square alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">Bestseller</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="3"
+              data-name="Noir Atelier Neck Square"
+              data-category="Silk Scarves"
+              data-price="54.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Minimalist obsidian and sand silk neck square finished with precision hand-stitched hems. Pairs cleanly with crisp shirting and structured coats."
+              data-url="/verzelo/product/3"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="3">
+              <input type="hidden" name="product_name" value="Noir Atelier Neck Square">
+              <input type="hidden" name="product_price" value="54.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="One Size">
+              <input type="hidden" name="color" value="#141312">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Silk Scarves</span>
+            <div class="meta-price">
+              <span class="current">$54</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/3">Noir Atelier Neck Square</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+              <span class="swatch-dot" style="background: #d6ccc2;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/2" class="shop-item-link" aria-label="Sienna Botanical Silk Twill">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Sienna Botanical Silk Twill" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Sienna Botanical Silk Twill alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge">New</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="2"
+              data-name="Sienna Botanical Silk Twill"
+              data-category="Silk Scarves"
+              data-price="62.0"
+              data-original=""
+              data-image="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Lightweight printed silk square featuring warm botanical geometry and a subtly lustrous matte sheen. Breathable across all four seasons."
+              data-url="/verzelo/product/2"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="2">
+              <input type="hidden" name="product_name" value="Sienna Botanical Silk Twill">
+              <input type="hidden" name="product_price" value="62.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="One Size">
+              <input type="hidden" name="color" value="#9c6644">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Silk Scarves</span>
+            <div class="meta-price">
+              <span class="current">$62</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/2">Sienna Botanical Silk Twill</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #9c6644;"></span>
+            
+              <span class="swatch-dot" style="background: #d4a373;"></span>
+            
+              <span class="swatch-dot" style="background: #faf8f5;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+      
+      
+      <article class="shop-item" data-reveal>
+        <div class="shop-item-media">
+          <a href="/verzelo/product/1" class="shop-item-link" aria-label="Amalfi Mulberry Silk Scarf">
+            <img class="img-primary" src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Amalfi Mulberry Silk Scarf" loading="lazy" decoding="async">
+            <img class="img-secondary" src="https://images.unsplash.com/photo-1584030373081-f37b7bb4fa8e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Amalfi Mulberry Silk Scarf alternate view" loading="lazy" decoding="async">
+          </a>
+
+          <div class="shop-badges">
+            
+              <span class="shop-badge dark">-20%</span>
+            
+          </div>
+
+          <div class="shop-hover-bar">
+            <button
+              type="button"
+              class="shop-qv-btn"
+              data-id="1"
+              data-name="Amalfi Mulberry Silk Scarf"
+              data-category="Silk Scarves"
+              data-price="68.0"
+              data-original="85.0"
+              data-image="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-raw-image="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              data-description="Hand-rolled 100% Grade-6A mulberry silk twill scarf with luminous drape and warm terracotta-ivory motif. Designed for effortless neck, hair, or tote styling."
+              data-url="/verzelo/product/1"
+            >
+              Quick View
+            </button>
+            <form action="/verzelo/cart/add" method="POST" class="quick-add-form">
+              <input type="hidden" name="product_id" value="1">
+              <input type="hidden" name="product_name" value="Amalfi Mulberry Silk Scarf">
+              <input type="hidden" name="product_price" value="68.0">
+              <input type="hidden" name="product_image" value="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=1000&amp;q=85">
+              <input type="hidden" name="size" value="One Size">
+              <input type="hidden" name="color" value="#c9976b">
+              <button type="submit" class="shop-bag-btn" title="Add to Bag">
+                + Bag
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="shop-item-meta">
+          <div class="meta-row">
+            <span class="meta-cat">Silk Scarves</span>
+            <div class="meta-price">
+              <span class="current">$68</span>
+              
+                <span class="original">$85</span>
+              
+            </div>
+          </div>
+          <h3 class="meta-title">
+            <a href="/verzelo/product/1">Amalfi Mulberry Silk Scarf</a>
+          </h3>
+          
+          <div class="meta-swatches" aria-label="Available tones">
+            
+              <span class="swatch-dot" style="background: #c9976b;"></span>
+            
+              <span class="swatch-dot" style="background: #141312;"></span>
+            
+              <span class="swatch-dot" style="background: #e8dfd5;"></span>
+            
+          </div>
+          
+        </div>
+      </article>
+    
+  </div>
+
+  <!-- 5. EDITORIAL PAGINATION -->
+  
+</section>
+
+<!-- 6. EDITORIAL STYLING CONCIERGE BAND -->
+<section class="shop-concierge">
+  <div class="concierge-inner">
+    <div>
+      <span class="shop-kicker">Atelier Guidance</span>
+      <h2>Need help choosing a weight,<br><em>size, or pairing?</em></h2>
+    </div>
+    <div class="concierge-right">
+      <p>Our stylists are happy to recommend fabric pairings, gift wrapping, or sizing measurements before you order.</p>
+      <a href="/verzelo/contact/" class="underline-link">Speak with Concierge <i class="fa fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER SLIDE-OVER DRAWER (LEFT) -->
+<div class="drawer-backdrop" id="filterBackdrop"></div>
+<aside class="editorial-filter-drawer" id="filterDrawer" aria-hidden="true">
+  <div class="ef-header">
+    <div>
+      <span class="shop-kicker">Refine</span>
+      <h3>Filter Archive</h3>
+    </div>
+    <button type="button" class="ef-close" id="drawerCloseBtn" aria-label="Close filters">
+      <i class="fa fa-times"></i>
+    </button>
+  </div>
+  <div class="ef-body">
+    <form id="filterForm" method="get" action="/verzelo/products/" class="ef-form">
+  <input type="hidden" name="page" value="1">
+  <input type="hidden" name="per_page" value="12">
+  <input type="hidden" name="sort" value="newest">
+  
+
+  <!-- CATEGORIES -->
+  <div class="ef-group">
+    <span class="ef-label">01 / Category</span>
+    <ul class="ef-cat-list">
+      <li>
+        <a href="/verzelo/products/?page=1&amp;per_page=12&amp;sort=newest"
+           class="is-active">
+          All Pieces
+        </a>
+      </li>
+      
+        
+        <li>
+          <a href="/verzelo/products/?page=1&amp;per_page=12&amp;sort=newest&amp;category=Cashmere+%26+Wraps"
+             class="">
+            Cashmere &amp; Wraps
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="/verzelo/products/?page=1&amp;per_page=12&amp;sort=newest&amp;category=Everyday+Essentials"
+             class="">
+            Everyday Essentials
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="/verzelo/products/?page=1&amp;per_page=12&amp;sort=newest&amp;category=Silk+Scarves"
+             class="">
+            Silk Scarves
+          </a>
+        </li>
+      
+        
+        <li>
+          <a href="/verzelo/products/?page=1&amp;per_page=12&amp;sort=newest&amp;category=Tailored+Outerwear"
+             class="">
+            Tailored Outerwear
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+
+  <!-- PRICE RANGE -->
+  <div class="ef-group">
+    <span class="ef-label">02 / Price Range ($)</span>
+    <div class="ef-price-row">
+      <div class="ef-field">
+        <label for="min_price">Min</label>
+        <input type="number" name="min_price" id="min_price" min="0" placeholder="40"
+               value="">
+      </div>
+      <div class="ef-field">
+        <label for="max_price">Max</label>
+        <input type="number" name="max_price" id="max_price" min="0" placeholder="300"
+               value="">
+      </div>
+    </div>
+  </div>
+
+  <!-- SIZES -->
+  <div class="ef-group">
+    <span class="ef-label">03 / Size</span>
+    <div class="ef-size-grid">
+      
+      <label class="ef-size-chip">
+        <input type="checkbox" name="size" value="One Size"
+               >
+        <span>One Size</span>
+      </label>
+      
+      <label class="ef-size-chip">
+        <input type="checkbox" name="size" value="Small"
+               >
+        <span>Small</span>
+      </label>
+      
+      <label class="ef-size-chip">
+        <input type="checkbox" name="size" value="Medium"
+               >
+        <span>Medium</span>
+      </label>
+      
+      <label class="ef-size-chip">
+        <input type="checkbox" name="size" value="Large"
+               >
+        <span>Large</span>
+      </label>
+      
+      <label class="ef-size-chip">
+        <input type="checkbox" name="size" value="X-Large"
+               >
+        <span>X-Large</span>
+      </label>
+      
+    </div>
+  </div>
+
+  <div class="ef-actions">
+    <button type="submit" class="ef-apply-btn apply-filters-btn">Apply Refinement</button>
+    <a href="/verzelo/products/" class="ef-reset-link">Reset All</a>
+  </div>
+</form>
+  </div>
+</aside>
+
+<!-- QUICK-VIEW SLIDE-OVER DRAWER (RIGHT) -->
+<div class="drawer-backdrop" id="qvBackdrop"></div>
+<aside class="shop-qv-drawer" id="qvDrawer" role="dialog" aria-modal="true" aria-hidden="true">
+  <button type="button" class="qv-close" id="qvClose" aria-label="Close quick view">
+    <i class="fa fa-times"></i>
+  </button>
+  <div class="qv-media"><img id="qvImage" src="" alt=""></div>
+  <div class="qv-body">
+    <span class="shop-kicker" id="qvCategory">Collection</span>
+    <h3 id="qvTitle">Product</h3>
+    <div class="qv-price-row">
+      <span class="qv-price" id="qvPrice">$0</span>
+      <span class="qv-original" id="qvOriginal"></span>
+    </div>
+    <p class="qv-desc" id="qvDesc"></p>
+
+    <form action="/verzelo/cart/add" method="POST" class="qv-form">
+      <input type="hidden" name="product_id" id="qvInputId">
+      <input type="hidden" name="product_name" id="qvInputName">
+      <input type="hidden" name="product_price" id="qvInputPrice">
+      <input type="hidden" name="product_image" id="qvInputImage">
+
+      <div class="qv-sizes">
+        <label><input type="radio" name="size" value="One Size" checked><span>One Size</span></label>
+        <label><input type="radio" name="size" value="Small"><span>S</span></label>
+        <label><input type="radio" name="size" value="Medium"><span>M</span></label>
+        <label><input type="radio" name="size" value="Large"><span>L</span></label>
+      </div>
+
+      <button type="submit" class="qv-submit-btn">Add to Bag</button>
+      <a href="#" class="qv-detail-link" id="qvFullLink">View Full Piece Details <i class="fa fa-arrow-right"></i></a>
+    </form>
+  </div>
+</aside>
+
+
+    <section class="newsletter-promo">
+      <div class="promo-container">
+        <div class="promo-text">
+          <span class="promo-kicker">Private Access</span>
+          <h2>First word on new drops<br><em>&amp; private seasonal edits.</em></h2>
+        </div>
+        <form class="promo-form" id="newsletterPromoForm">
+          <div class="input-group">
+            <i class="fa fa-envelope"></i>
+            <input type="email" class="promo-input" placeholder="Your email address" required>
+          </div>
+          <button type="submit" class="promo-btn">Join the List <i class="fa fa-arrow-right"></i></button>
+          <p class="promo-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-top py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Information Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Information</h3>
+          <ul>
+            <li><a href="/verzelo/">Home</a></li>
+            <li><a href="/verzelo/policy/">Terms & Conditions</a></li>
+            <li><a href="/verzelo/policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- My Account Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>My Account</h3>
+          <ul>
+            
+              <li><a href="/verzelo/login">Login</a></li>
+              <li><a href="/verzelo/signup">Register</a></li>
+            
+            <li><a href="/verzelo/cart/">Cart</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Contact</h3>
+          <ul class="contact-list">
+            <li><i class="fa fa-map-marker"></i> 1234 Fashion Ave, NY</li>
+            <li><i class="fa fa-phone"></i> (0126) 922-0162</li>
+            <li><i class="fa fa-envelope"></i> support@verzelo.com</li>
+          </ul>
+          <div class="footer-social mt-3">
+            <a href="https://www.facebook.com/profile.php?id=61573054568265"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.instagram.com/officialverzelo/"><i class="fa fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@officialverzelo"><i class="fa fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="col-md-3 col-sm-6 footer-widget">
+          <h3>Newsletter</h3>
+          <p>Subscribe for the latest updates and offers.</p>
+          <form class="newsletter-form d-flex">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit"><i class="fa fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom py-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">© 2026 Verzelo. All Rights Reserved.</p>
+      <div class="payment-icons">
+        <i class="fa fa-cc-visa"></i>
+        <i class="fa fa-cc-mastercard"></i>
+        <i class="fa fa-cc-amex"></i>
+        <i class="fa fa-cc-paypal"></i>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="back-to-top"><i class="fa fa-arrow-up"></i></a>
+</footer>
+
+
+  
+  
+    <script src="/verzelo/static/js/layout.js" defer></script>
+     <!-- noUiSlider JS for the dual‐thumb slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.js"
+          integrity="sha512-6U7BIgHb5J+3TvQDxMgLfvwlA94GhMXcYaFkg+o2nyH45GzhYty/5HsP2HBUxHdCjcI+sBNTKtaXRMlRbG/deQ=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <script src="/verzelo/static/js/product.js" defer></script>
+
+
+<script>
+document.addEventListener('submit', function (event) {
+  event.preventDefault();
+  window.alert('This is a static preview. This feature is available in the live app.');
+});
+</script>
+</body>
+</html>
